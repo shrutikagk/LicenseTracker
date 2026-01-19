@@ -1,0 +1,5 @@
+package com.prodapt.License_Tracker.Entity;
+
+public class Vendor {
+
+}

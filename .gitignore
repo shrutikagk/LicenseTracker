@@ -1,0 +1,289 @@
+# ==================== BUILD ARTIFACTS ====================
+
+# Backend (Maven)
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/*.jar
+backend/*.war
+
+# Frontend (Node.js/Vite)
+frontend/license-tracker-frontend/node_modules/
+frontend/license-tracker-frontend/dist/
+frontend/license-tracker-frontend/.vite/
+frontend/license-tracker-frontend/out/
+
+# Build cache
+.cache/
+.parcel-cache/
+
+# ==================== IDE & EDITOR FILES ====================
+
+# IntelliJ IDEA
+*.iml
+*.iws
+*.ipr
+.idea/
+.idea_modules/
+out/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.c9/
+*.launch
+.factorypath
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt][a-z]
+*.un~
+Session.vim
+.netrwhist
+*~
+.DS_Store
+
+# Atom
+.atom/
+.apm/
+
+# ==================== DEPENDENCIES ====================
+
+# Maven
+.m2/
+.mvn/wrapper/maven-wrapper.jar
+maven-wrapper.properties
+
+# Node.js / npm
+node_modules/
+npm-debug.log*
+npm-debug.log
+npm-error.log
+lerna-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.npm
+
+# pnpm
+pnpm-lock.yaml
+
+# PNPM
+.pnpm-store/
+
+# Yarn
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# ==================== ENVIRONMENT & SECRETS ====================
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# Sensitive configuration
+*.key
+*.pem
+*.crt
+*.cer
+*.pfx
+*.p12
+*.jks
+*.p8
+
+# Application properties with credentials
+src/main/resources/application-dev.properties
+src/main/resources/application-prod.properties
+
+# ==================== OPERATING SYSTEM FILES ====================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+.com.apple.timemachine.supported
+
+# Linux
+.directory
+.Trash-*
+
+# ==================== TEMPORARY & RUNTIME FILES ====================
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# ==================== JAVA & SPRING SPECIFIC ====================
+
+# Spring Boot
+.gradle/
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+
+# Java
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Compilation
+bin/
+classes/
+
+# ==================== VITE/BUILD SPECIFIC ====================
+
+# Vite
+dist-ssr/
+*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Rollup
+.rollup.cache/
+
+# ==================== MISC ====================
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE temp files
+*.swp
+*.swo
+*~
+
+# Generated files
+.generated/
+generated/
+
+# Documentation
+.jekyll-cache/
+.sass-cache/
+
+# Test coverage
+coverage/
+.nyc_output/
+htmlcov/
+
+# Debugging
+.wdb
+.ruby-debug-history
+*.dSYM/
+
+# ==================== PROJECT SPECIFIC ====================
+
+# Local development notes
+notes.md
+TODO.md
+*.local.md
+
+# Database files
+*.sql
+*.sql.bak
+db/
+data/
+
+# Reports
+reports/
+*.pdf
+*.xlsx
+*.xls
+
+# SSL/TLS certificates for testing
+groq-truststore.jks
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# ==================== DOCKER ====================
+
+# Docker compose
+docker-compose.override.yml
+.dockerignore
+
+# ==================== GIT ====================
+
+# Git merge files
+*.orig
+.merge_file_*
+
+# ==================== CI/CD ====================
+
+# GitHub Actions
+.github/workflows/*.local.yml
+
+# Jenkins
+jenkins-workspace/
+.jenkins/
+
+# ==================== KEEP NECESSARY FILES ====================
+
+# Don't ignore these specific files/folders
+!.gitkeep
+!.gitignore
+!.env.example
+!.env.sample
+!.github/
+!.github/workflows/
+!.editorconfig
+!.prettierrc
+!.eslintrc

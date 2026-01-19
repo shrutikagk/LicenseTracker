@@ -1,0 +1,141 @@
+/* ---------- GLOBAL RESET ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------- ROOT THEME ---------- */
+:root {
+  --bg-main: #0f172a;         /* dark navy */
+  --bg-card: #1e293b;         /* card background */
+  --bg-accent: #2563eb;       /* primary blue */
+  --bg-accent-hover: #1d4ed8;
+
+  --text-main: #f3f4f5;
+  --text-muted: #c7cfea;
+
+  --success: #22c55e;
+  --warning: #facc15;
+  --danger: #ef4444;
+
+  --radius: 10px;
+}
+
+/* ---------- BODY ---------- */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+/* ---------- PAGE CONTAINER ---------- */
+.page {
+  padding: 25px;
+}
+
+/* ---------- CARD ---------- */
+.card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  margin-bottom: 20px;
+}
+
+/* ---------- HEADINGS ---------- */
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+/* ---------- BUTTONS ---------- */
+button {
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: var(--bg-accent);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--bg-accent-hover);
+}
+
+.btn-danger {
+  background-color: var(--danger);
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #475569;
+  color: white;
+}
+
+/* ---------- TABLE ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #334155;
+  color: var(--text-muted);
+}
+
+tr:nth-child(even) {
+  background-color: #273449;
+}
+
+/* ---------- STATUS BADGES ---------- */
+.badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-success {
+  background-color: var(--success);
+}
+
+.badge-danger {
+  background-color: var(--danger);
+}
+
+.badge-warning {
+  background-color: var(--warning);
+  color: black;
+}
+/* ---------- TABLE CONTAINER ---------- */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius);
+}
+
+/* Prevent table from breaking layout */
+.table-container table {
+  min-width: 1200px; /* adjust if needed */
+}
+td {
+  word-break: break-word;
+  white-space: normal;
+}
+th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
