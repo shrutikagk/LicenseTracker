@@ -111,6 +111,7 @@ pnpm-lock.yaml
 *.p8
 
 # Application properties with credentials
+src/main/resources/application.properties
 src/main/resources/application-dev.properties
 src/main/resources/application-prod.properties
 
